@@ -229,3 +229,12 @@ body { background: radial-gradient(ellipse at 85% 8%, rgba(51, 155, 178, .09), t
 @media (max-width: 699px) {
   .training-wordmark { width: 204px; }
 }
+
+/* Three secondary product cards: preserve the existing single-column mobile layout. */
+.product-card-4::before { background: radial-gradient(circle at 100% 0,rgba(82,201,160,.09),transparent 65%); }
+@media (min-width: 700px) and (max-width: 1099px) {
+  .product-grid > div:has(.product-card-4) { grid-column: 1 / -1; }
+}
+@media (min-width: 1100px) {
+  .product-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}

@@ -28,3 +28,5 @@ The header and footer use the designer-supplied WinterBorn vector artwork in `pu
 - RemoteRaid — https://remoteraid.app
 - WNTR Training — in development
 - LureWise — upcoming
+
+- Renovering & hem / Renovation & home — under development; descriptive working label, final product name not decided

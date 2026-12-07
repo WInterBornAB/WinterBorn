@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const siteUrl = "https://www.winterborn.se";
-const siteTitle = "WinterBorn AB – Digitala produkter för spel, träning och fritid";
+const siteTitle = "WinterBorn AB – Digitala produkter för spel, träning, fritid och hem";
 const siteDescription =
-  "WinterBorn AB utvecklar digitala produkter och tjänster för spel, träning och fritid – bland annat Remote Raid och WNTR Training.";
+  "WinterBorn AB utvecklar digitala produkter och tjänster för spel, träning, fritid och hem – bland annat Remote Raid, WNTR Training, LureWise och en renoveringsplattform under utveckling.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

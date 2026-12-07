@@ -25,7 +25,7 @@ export const siteContent: Record<Language, SiteContent> = {
     nav: { products: "Produkter", about: "Om", contact: "Kontakt" },
     hero: {
       title: "Digitala produkter för det du gillar att göra.",
-      description: "Vi bygger digitala tjänster för spel, träning och fritid. Med fokus på enkelhet, användbarhet och upplevelsen i varje detalj.",
+      description: "Vi bygger digitala tjänster för spel, träning, fritid och hemmet. Med fokus på enkelhet, användbarhet och upplevelsen i varje detalj.",
       explore: "Utforska Remote Raid",
       contact: "Kontakta oss",
     },
@@ -34,7 +34,7 @@ export const siteContent: Record<Language, SiteContent> = {
       featuredLink: "Öppna Remote Raid",
       previewAlt: "Remote Raids gränssnitt med val mellan Raids och Dynamax Raids.",
       title: "Byggda för att användas.",
-      intro: "Tre produkter i olika faser, samlade under samma bolag och samma ambition: tydliga digitala lösningar som höjer upplevelser.",
+      intro: "Fyra produkter i olika faser, samlade under samma bolag och samma ambition: tydliga digitala lösningar som höjer upplevelser.",
       items: [
         {
           name: "Remote Raid",
@@ -58,6 +58,12 @@ export const siteContent: Record<Language, SiteContent> = {
           eyebrow: "Fishing intelligence",
           description: "En kommande plattform för smartare val av fiskedrag, tackelhantering och fångstloggning.",
           status: "Kommer senare",
+        },
+        {
+          name: "Renovering & hem",
+          eyebrow: "Home renovation platform",
+          description: "Vi utvecklar en smart plattform för husägare som samlar renoveringsplanering, budget, materialval och dokumentation på ett ställe – från första idé till långsiktigt husägande.",
+          status: "Under utveckling",
         },
       ],
     },
@@ -85,7 +91,7 @@ export const siteContent: Record<Language, SiteContent> = {
     nav: { products: "Products", about: "About", contact: "Contact" },
     hero: {
       title: "Digital products for what you love doing.",
-      description: "We build digital services for gaming, training and leisure. With a focus on simplicity, usability and the details that shape the experience.",
+      description: "We build digital services for gaming, training, leisure and the home. With a focus on simplicity, usability and the details that shape the experience.",
       explore: "Explore Remote Raid",
       contact: "Contact us",
     },
@@ -94,7 +100,7 @@ export const siteContent: Record<Language, SiteContent> = {
       featuredLink: "Open Remote Raid",
       previewAlt: "Remote Raid interface with a choice between Raids and Dynamax Raids.",
       title: "Built to be used.",
-      intro: "Three products at different stages, brought together by one company and one ambition: clear digital solutions that elevate experiences.",
+      intro: "Four products at different stages, brought together by one company and one ambition: clear digital solutions that elevate experiences.",
       items: [
         {
           name: "Remote Raid",
@@ -118,6 +124,12 @@ export const siteContent: Record<Language, SiteContent> = {
           eyebrow: "Fishing intelligence",
           description: "An upcoming platform for smarter lure selection, tackle management and catch logging.",
           status: "Coming later",
+        },
+        {
+          name: "Renovation & home",
+          eyebrow: "Home renovation platform",
+          description: "We are developing a smart platform for homeowners to bring renovation planning, budgets, material choices and documentation together – from the first idea to long-term homeownership.",
+          status: "In development",
         },
       ],
     },
