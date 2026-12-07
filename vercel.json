@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "feature/renovation-product-card": false
+    }
+  }
+}
