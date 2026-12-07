@@ -1,5 +1,10 @@
 export type Language = "sv" | "en";
 
+export const remoteRaidLinks = {
+  landing: "https://remoteraid.app/remote-raids",
+  googlePlay: "https://play.google.com/store/apps/details?id=app.remoteraid",
+} as const;
+
 export type Product = {
   name: string;
   eyebrow: string;
@@ -13,7 +18,7 @@ export type Product = {
 export type SiteContent = {
   nav: { products: string; about: string; contact: string };
   hero: { title: string; description: string; explore: string; contact: string };
-  products: { kicker: string; title: string; intro: string; featuredLink: string; previewAlt: string; items: Product[] };
+  products: { kicker: string; title: string; intro: string; featuredLink: string; playLink: string; previewAlt: string; items: Product[] };
   about: { kicker: string; title: string; body: string };
   company: { kicker: string; title: string; body: string; location: string; registration: string };
   contact: { kicker: string; title: string; body: string; email: string };
@@ -31,7 +36,8 @@ export const siteContent: Record<Language, SiteContent> = {
     },
     products: {
       kicker: "Produkter",
-      featuredLink: "Öppna Remote Raid",
+      featuredLink: "Läs mer om Remote Raid",
+      playLink: "Ladda ner på Google Play",
       previewAlt: "Remote Raids gränssnitt med val mellan Raids och Dynamax Raids.",
       title: "Byggda för att användas.",
       intro: "Fyra produkter i olika faser, samlade under samma bolag och samma ambition: tydliga digitala lösningar som höjer upplevelser.",
@@ -39,10 +45,8 @@ export const siteContent: Record<Language, SiteContent> = {
         {
           name: "Remote Raid",
           eyebrow: "Gaming utility",
-          description: "En digital tjänst för att matcha och koordinera spelare kring remote raids.",
-          status: "Live / test",
-          href: "https://remoteraid.app",
-          external: true,
+          description: "En digital tjänst som hjälper Pokémon GO-spelare att hitta, organisera och genomföra remote raids på ett smidigt sätt.",
+          status: "Finns på Google Play",
         },
         {
           name: "WNTR Training",
@@ -50,8 +54,6 @@ export const siteContent: Record<Language, SiteContent> = {
           eyebrow: "Training platform",
           description: "En träningsplattform för atleter och coacher med strukturerade program, progression och enkel uppföljning.",
           status: "Under utveckling",
-          href: "https://wntrtraining.app",
-          external: true,
         },
         {
           name: "LureWise",
@@ -61,8 +63,8 @@ export const siteContent: Record<Language, SiteContent> = {
         },
         {
           name: "Renovering & hem",
-          eyebrow: "Home renovation platform",
-          description: "Vi utvecklar en smart plattform för husägare som samlar renoveringsplanering, budget, materialval och dokumentation på ett ställe – från första idé till långsiktigt husägande.",
+          eyebrow: "Renovering och bostadsägande",
+          description: "Vi utvecklar en smart plattform för bostadsägare som samlar renoveringsplanering, budget, materialval och dokumentation på ett ställe – från första idé till färdigt hem. För villor, bostadsrätter och fritidshus.",
           status: "Under utveckling",
         },
       ],
@@ -97,7 +99,8 @@ export const siteContent: Record<Language, SiteContent> = {
     },
     products: {
       kicker: "Products",
-      featuredLink: "Open Remote Raid",
+      featuredLink: "Learn more about Remote Raid",
+      playLink: "Get it on Google Play",
       previewAlt: "Remote Raid interface with a choice between Raids and Dynamax Raids.",
       title: "Built to be used.",
       intro: "Four products at different stages, brought together by one company and one ambition: clear digital solutions that elevate experiences.",
@@ -105,10 +108,8 @@ export const siteContent: Record<Language, SiteContent> = {
         {
           name: "Remote Raid",
           eyebrow: "Gaming utility",
-          description: "A digital service for matching and coordinating players around remote raids.",
-          status: "Live / testing",
-          href: "https://remoteraid.app",
-          external: true,
+          description: "A digital service that helps Pokémon GO players find, organize and take part in remote raids with ease.",
+          status: "Available on Google Play",
         },
         {
           name: "WNTR Training",
@@ -116,8 +117,6 @@ export const siteContent: Record<Language, SiteContent> = {
           eyebrow: "Training platform",
           description: "A training platform for athletes and coaches with structured programming, progression and simple follow-up.",
           status: "In development",
-          href: "https://wntrtraining.app",
-          external: true,
         },
         {
           name: "LureWise",
@@ -128,7 +127,7 @@ export const siteContent: Record<Language, SiteContent> = {
         {
           name: "Renovation & home",
           eyebrow: "Home renovation platform",
-          description: "We are developing a smart platform for homeowners to bring renovation planning, budgets, material choices and documentation together – from the first idea to long-term homeownership.",
+          description: "We’re developing a smart platform for property owners that brings renovation planning, budgets, material choices and documentation together in one place, from the first idea to a finished home. For houses, owner-occupied apartments and holiday homes.",
           status: "In development",
         },
       ],

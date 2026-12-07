@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { SiteContent } from "@/content/site-content";
+import { remoteRaidLinks, type SiteContent } from "@/content/site-content";
 
 type ProductGridProps = { content: SiteContent["products"] };
 
@@ -27,15 +27,17 @@ export function ProductGrid({ content }: ProductGridProps) {
               <h3>{featured.name}</h3>
             </div>
             <p className="featured-description">{featured.description}</p>
-            <a className="primary-button" href={featured.href} target="_blank" rel="noreferrer">
-              {content.featuredLink}<span aria-hidden="true">↗</span>
-            </a>
+            <div className="featured-actions">
+              <a className="primary-button" href={remoteRaidLinks.landing}>
+                {content.featuredLink}<span aria-hidden="true">↗</span>
+              </a>
+              <a className="secondary-button" href={remoteRaidLinks.googlePlay}>
+                {content.playLink}<span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
           <div className="app-preview">
-            <div className="preview-toolbar" aria-hidden="true"><span className="preview-dots">•••</span><span>remoteraid.app</span></div>
-            <div className="preview-screen">
-              <Image src="/products/remote-raid.png" alt={content.previewAlt} width={723} height={731} sizes="(max-width: 899px) 90vw, 600px" />
-            </div>
+            <Image src="/products/remote-raid.png" alt={content.previewAlt} width={723} height={731} unoptimized />
           </div>
         </article>
 

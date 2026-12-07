@@ -2,14 +2,14 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { siteContent, type Language } from "@/content/site-content";
 import { Hero } from "@/components/hero";
 import { ProductGrid } from "@/components/product-grid";
 import { CompanySections } from "@/components/company-sections";
 import { shouldResetScroll } from "@/lib/scroll-restoration";
 
-export function SiteShell() {
-  const [language, setLanguage] = useState<Language>("sv");
+export function SiteShell({ language }: { language: Language }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const content = siteContent[language];
   const menuLabel = language === "sv" ? "Öppna meny" : "Open menu";
@@ -54,9 +54,9 @@ export function SiteShell() {
           </nav>
           <div className="header-actions">
             <div className="language-switch" aria-label={language === "sv" ? "Välj språk" : "Choose language"}>
-              <button type="button" aria-pressed={language === "sv"} onClick={() => setLanguage("sv")}>SV</button>
+              <Link href="/" prefetch={false} hrefLang="sv" lang="sv" aria-label="Svenska" aria-current={language === "sv" ? "page" : undefined}>SV</Link>
               <span aria-hidden="true">/</span>
-              <button type="button" aria-pressed={language === "en"} onClick={() => setLanguage("en")}>EN</button>
+              <Link href="/en" prefetch={false} hrefLang="en" lang="en" aria-label="English" aria-current={language === "en" ? "page" : undefined}>EN</Link>
             </div>
             <button
               className={`mobile-menu-toggle${menuOpen ? " is-open" : ""}`}

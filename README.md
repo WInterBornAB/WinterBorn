@@ -25,8 +25,8 @@ npm run build
 The header and footer use the designer-supplied WinterBorn vector artwork in `public/brand/winterborn-horizontal.svg`. The original symbol and outlined lettering are arranged horizontally without changing their colors or proportions. The light lettering is intended for the dark site background.
 
 ## Products
-- RemoteRaid — https://remoteraid.app
-- WNTR Training — in development
+- Remote Raid — https://remoteraid.app/remote-raids and https://play.google.com/store/apps/details?id=app.remoteraid
+- WNTR Training — in development; no outbound link while the product site returns a server error
 - LureWise — upcoming
 
 - Renovering & hem / Renovation & home — under development; descriptive working label, final product name not decided
